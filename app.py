@@ -1,7 +1,11 @@
 import streamlit as st
 import requests
+import os
+from dotenv import load_dotenv
 
-API_KEY = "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"
+load_dotenv()
+
+API_KEY = os.getenv("NVIDIA_API_KEY")
 
 url = "https://integrate.api.nvidia.com/v1/chat/completions"
 
